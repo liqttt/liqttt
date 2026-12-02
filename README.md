@@ -23,8 +23,8 @@
 
 | Project | Description | Links |
 | :--- | :--- | :---: |
-| **Horizon** | GPU-driven terrain rendering pipeline utilizing meshlet partitioning and hardware mesh shaders for high-throughput geometry processing and general bug fixing | [Meshlet partitioning and hardware mesh shader terrain pipeline](https://github.com/horizon-rust/horizon/issues/17243) |
-| **Useful Utilities** | Open-source micro-tools built to help other developers | [View All](https://github.com/liqttt?tab=repositories) |
+| **Horizon** | Support Team • GPU-driven terrain rendering pipeline utilizing meshlet partitioning and hardware mesh shaders for high-throughput geometry processing and general bug fixing | [Meshlet partitioning and hardware mesh shader terrain pipeline](https://github.com/horizon-rust/horizon/issues/17243) |
+| **Useful Utilities, Mods, Shaders etc.** | Open-source micro-tools built to help other developers. Mods, Shaders etc. for Horizon | [View All](https://github.com/liqttt?tab=repositories) |
 
 ---
 
