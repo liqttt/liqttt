@@ -23,7 +23,7 @@
 
 | Project | Description | Links |
 | :--- | :--- | :---: |
-| **Horizon** | • Support Team  | [Meshlet partitioning and hardware mesh shader terrain pipeline](https://github.com/horizon-rust/horizon/issues/17243) |
+| **Horizon** | • Support Team • Contributor | [Horizon](https://github.com/horizon-rust/horizon/) |
 | **Useful Utilities, Mods, Shaders etc.** | Open-source micro-tools built to help other developers. Mods, Shaders etc. for Horizon | [View All](https://github.com/liqttt?tab=repositories) |
 
 ---
